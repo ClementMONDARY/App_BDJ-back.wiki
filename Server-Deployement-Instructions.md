@@ -19,4 +19,7 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 
 * `sudo dnf install git`
 
-## 
+## Intalling projects
+
+* `git clone https://github.com/ClementMONDARY/App_BDJ-back.git`
+* `git clone https://github.com/ClementMONDARY/App_BDJ.git`
