@@ -56,12 +56,12 @@ services:
       - db
 
   frontend:
-    build: ../App_BDJ
+    build: ./App_BDJ
     ports:
       - "8081:8081"
       - "19000:19000"
     volumes:
-      - ../App_BDJ:/app
+      - ./App_BDJ:/app
       - /app/node_modules
     environment:
       - CHOKIDAR_USEPOLLING=true
