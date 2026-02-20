@@ -27,8 +27,7 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 * `git clone https://github.com/ClementMONDARY/App_BDJ.git`
 
 ## Creating docker-compose
-```
-yml
+```yml
 services:
   db:
     image: postgres:latest
