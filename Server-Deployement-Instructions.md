@@ -42,6 +42,8 @@ BASE_URL="http://172.17.250.119:3000"
 ```
 
 ## Creating docker-compose
+1. `$ touch docker-compose.yml`
+2. Paste the following content:
 ```yml
 services:
   db:
