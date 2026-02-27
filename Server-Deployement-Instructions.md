@@ -90,3 +90,6 @@ services:
 volumes:
   pg_data:
 ```
+
+## Start containers
+`$ docker compose up -d`
