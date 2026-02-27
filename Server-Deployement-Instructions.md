@@ -36,7 +36,7 @@ services:
     ports:
       - "${POSTGRES_PORT}:5432"
     volumes:
-      - pg_data:/var/lib/postgresql/data
+      - pg_data:/var/lib/postgresql
       - ./initdb.d/:/docker-entrypoint-initdb.d
     environment:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
@@ -51,7 +51,7 @@ services:
     env_file:
       - ./App_BDJ-back/.env
     environment:
-      - DB_HOST=db 
+      - DB_HOST=db
     depends_on:
       - db
 
@@ -69,4 +69,7 @@ services:
       - EXPO_PACKAGER_PROXY_URL=http://127.0.0.1:8081
     stdin_open: true
     tty: true
+
+volumes:
+  pg_data:
 ```
