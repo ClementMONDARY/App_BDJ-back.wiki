@@ -26,6 +26,21 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 * `git clone https://github.com/ClementMONDARY/App_BDJ-back.git`
 * `git clone https://github.com/ClementMONDARY/App_BDJ.git`
 
+## Create .env
+1. `$ touch .env`
+2. Paste the following content:
+```.env
+PGHOST=localhost
+POSTGRES_PORT=5432
+POSTGRES_USER=user
+POSTGRES_PASSWORD=password
+POSTGRES_DB=app_bdj
+
+DATABASE_URL="postgres://user:password@localhost:5432/app_bdj"
+JWT_SECRET="VYfV-ULZen8XO2vzuENMWKNBuEYox0gP4k15zYf0LLY"
+BASE_URL="http://172.17.250.119:3000"
+```
+
 ## Creating docker-compose
 ```yml
 services:
