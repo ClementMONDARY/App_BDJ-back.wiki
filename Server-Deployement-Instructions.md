@@ -27,7 +27,7 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 * `git clone https://github.com/ClementMONDARY/App_BDJ.git`
 
 ## Create .env
-1. `$ touch .env`
+1. `$ nvim .env`
 2. Paste the following content:
 ```.env
 PGHOST=localhost
@@ -42,7 +42,7 @@ BASE_URL="http://172.17.250.119:3000"
 ```
 
 ## Creating docker-compose
-1. `$ touch docker-compose.yml`
+1. `$ nvim docker-compose.yml`
 2. Paste the following content:
 ```yml
 services:
