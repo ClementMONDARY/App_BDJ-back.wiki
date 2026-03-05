@@ -42,7 +42,7 @@ PGHOST=db
 DATABASE_URL="postgres://user:password@db:5432/app_bdj"
 # generate a secret key for safety measures
 JWT_SECRET="super-secret-dev-key-do-not-use-in-prod"
-# to replace with ip address (view in "ip addr")
+# to replace with your ip address (view in "ip addr")
 BASE_URL="http://YOUR_IP_ADDRESS:3000"
 ```
 
