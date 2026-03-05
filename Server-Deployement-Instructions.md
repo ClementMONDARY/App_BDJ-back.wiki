@@ -27,22 +27,22 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 * `git clone https://github.com/ClementMONDARY/App_BDJ.git`
 
 ## Create .env
-1. `$ nvim .env`
+1. `$ vim .env`
 2. Paste the following content:
 ```.env
-PGHOST=localhost
+PGHOST=db
 POSTGRES_PORT=5432
 POSTGRES_USER=user
 POSTGRES_PASSWORD=password
 POSTGRES_DB=app_bdj
 
-DATABASE_URL="postgres://user:password@localhost:5432/app_bdj"
+DATABASE_URL="postgres://user:password@db:5432/app_bdj"
 JWT_SECRET="VYfV-ULZen8XO2vzuENMWKNBuEYox0gP4k15zYf0LLY"
 BASE_URL="http://172.17.250.119:3000"
 ```
 
 ## Creating docker-compose
-1. `$ nvim docker-compose.yml`
+1. `$ vim docker-compose.yml`
 2. Paste the following content:
 ```yml
 services:
@@ -54,7 +54,7 @@ services:
       - "${POSTGRES_PORT}:5432"
     volumes:
       - pg_data:/var/lib/postgresql
-      - ./initdb.d/:/docker-entrypoint-initdb.d
+      - ./App_BDJ-back/docker/initdb.d/:/docker-entrypoint-initdb.d
     environment:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_USER: ${POSTGRES_USER}
