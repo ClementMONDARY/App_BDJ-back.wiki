@@ -40,7 +40,7 @@ DATABASE_URL="postgres://user:password@db:5432/app_bdj"
 JWT_SECRET="VYfV-ULZen8XO2vzuENMWKNBuEYox0gP4k15zYf0LLY"
 BASE_URL="http://172.17.250.119:3000"
 ```
-3. Apply it as well in the API directory: `cp .env App_BDJ-back/.env`
+3. Apply it as well in the API directory: `$ cp .env App_BDJ-back/.env`
 
 ## Creating docker-compose
 1. `$ vim docker-compose.yml`
