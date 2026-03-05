@@ -24,7 +24,6 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 ## Intalling projects
 
 * `git clone https://github.com/ClementMONDARY/App_BDJ-back.git`
-* `git clone https://github.com/ClementMONDARY/App_BDJ.git`
 
 ## Create .env
 1. `$ vim .env`
@@ -75,21 +74,6 @@ services:
       - DB_HOST=db
     depends_on:
       - db
-
-  frontend:
-    build: ./App_BDJ
-    ports:
-      - "8081:8081"
-      - "19000:19000"
-    volumes:
-      - ./App_BDJ:/app
-      - /app/node_modules
-    environment:
-      - CHOKIDAR_USEPOLLING=true
-      - REACT_NATIVE_PACKAGER_HOSTNAME=127.0.0.1
-      - EXPO_PACKAGER_PROXY_URL=http://127.0.0.1:8081
-    stdin_open: true
-    tty: true
 
 volumes:
   pg_data:
