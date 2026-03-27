@@ -28,7 +28,7 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 ## Start Container
 1. ```cd App_BDJ-back```
 2. ```cp .env.example .env```
-3. ```vim .env``` then replace the fields with needed variables
+3. ```vim .env``` then replace the fields with wanted variables
 
 ## Start containers
 `docker compose up -d`
