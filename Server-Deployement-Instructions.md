@@ -21,65 +21,14 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 
 * `sudo dnf install git`
 
-## Intalling projects
+## Intalling project
 
 * `git clone https://github.com/ClementMONDARY/App_BDJ-back.git`
 
-## Create .env
-1. ```vim .env```
-2. Paste the following content:
-```.env
-POSTGRES_PORT=5432
-POSTGRES_USER=user
-POSTGRES_PASSWORD=password
-POSTGRES_DB=app_bdj
-```
-3. Create another .env in the API directory: `$ vim App_BDJ-back/.env`
-4. Paste the following content:
-```.env
-PGHOST=db
-
-DATABASE_URL="postgres://user:password@db:5432/app_bdj"
-# generate a secret key for safety measures
-JWT_SECRET="super-secret-dev-key-do-not-use-in-prod"
-# to replace with your ip address (view in "ip addr")
-BASE_URL="http://YOUR_IP_ADDRESS:3000"
-```
-
-## Creating docker-compose
-1. `vim docker-compose.yml`
-2. Paste the following content:
-```yml
-services:
-  db:
-    image: postgres:latest
-    restart: always
-    shm_size: 128mb
-    ports:
-      - "${POSTGRES_PORT}:5432"
-    volumes:
-      - pg_data:/var/lib/postgresql
-      - ./App_BDJ-back/docker/initdb.d/:/docker-entrypoint-initdb.d
-    environment:
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
-      POSTGRES_USER: ${POSTGRES_USER}
-      POSTGRES_DB: ${POSTGRES_DB}
-
-  api:
-    build: ./App_BDJ-back
-    restart: always
-    ports:
-      - "3000:3000"
-    env_file:
-      - ./App_BDJ-back/.env
-    environment:
-      - DB_HOST=db
-    depends_on:
-      - db
-
-volumes:
-  pg_data:
-```
+## Start Container
+1. ```cd App_BDJ-back```
+2. ```cp .env.example .env```
+3. ```vim .env``` then replace the fields with needed variables
 
 ## Start containers
 `$ docker compose up -d`
