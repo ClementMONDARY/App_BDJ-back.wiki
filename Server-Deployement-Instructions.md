@@ -25,7 +25,7 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 
 * `git clone https://github.com/ClementMONDARY/App_BDJ-back.git`
 
-## Start Container
+## Config Variables
 1. ```cd App_BDJ-back```
 2. ```cp .env.example .env```
 3. ```vim .env``` then replace the fields with wanted variables
