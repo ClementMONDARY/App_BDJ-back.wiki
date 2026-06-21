@@ -44,7 +44,6 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 * `systemctl status sshd`
 * `sudo firewall-cmd --permanent --add-service=ssh`
 * `sudo firewall-cmd --reload`
-* `ip add` and take the server ip address for Windows connection
 
 ## Useful commands
 - access the db sh: `docker compose exec db sh -c 'psql -U $POSTGRES_USER -d $POSTGRES_DB'`
