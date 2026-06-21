@@ -15,6 +15,8 @@ We will setup the server on **Fedora**, you can find the ISO image at [this link
 
 * `sudo dnf config-manager addrepo --from-repofile https://download.docker.com/linux/fedora/docker-ce.repo`
 * `sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+* `sudo systemctl start docker`
+* `sudo systemctl enable docker`
 
 ## Installing Git
 [Installation guide](https://git-scm.com/install/linux)
